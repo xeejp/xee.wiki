@@ -2,7 +2,7 @@
 xeejp以下に新しくリポジトリを作ってローカルにクローンしてください
 
 ### 2. スクリプトファイルを追加する
-[Script API](https://github.com/xeejp/xee3rd/wiki/API-for-experiment-script)
+[Script API](https://github.com/xeejp/xee/wiki/API-for-experiment-script)
 を参考にしてスクリプトを書いてください。
 スクリプトの言語、ファイル名、ファイル構成等は自由です。
 
