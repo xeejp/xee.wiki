@@ -16,5 +16,5 @@ If you use some libraries of others, please edit this markdown file and add some
 * [ninenines/**cowboy**](https://github.com/ninenines/cowboy)
 * [elixircnk/**comeonin**](https://github.com/elixircnx/comeonin)
 * [ericmj/**postgrex**](https://github.com/ericmj/postgrex)
-* [ryo33/**onetime**](https://github.com/ryo33/onetime)
+* [ryo33/**onetime**](https://github.com/ryo33/onetime-elixir)
 
