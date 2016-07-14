@@ -54,12 +54,12 @@
 
 ```
 	$ cd ~/xee-master/experiments/
-    $ git clone https://github.com/xeejp/chicken-race.git
+    $ git clone https://github.com/xeejp/chicken-race.git ./chicken_race
 ```
 
 次に、以下のコマンドで実験ファイル群をコンパイルします。
 ```
-	$ cd \xee-master\experiments\chicken-race
+	$ cd \xee-master\experiments\chicken_race
 	$ npm install
 	$ webpack
 ```
