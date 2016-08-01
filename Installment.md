@@ -94,8 +94,9 @@ experiment "Chicken_Race",
 # for Mac OS users
 
 # for Linux users
-# How to setup Server
+# How to setup Server on Ubuntu
 
+# How to setup Server on CentOS
 ## OS install
 CentOS 7  
 言語やネットワーク設定をしてください。
@@ -208,3 +209,6 @@ yum -y install gcc gcc-c++
 yum -y install postgresql-server
 yum -y install postgresql
 ```
+
+# use docker
+[xee-ubuntu-image](https://github.com/xeejp/xee-ubuntu-image)
