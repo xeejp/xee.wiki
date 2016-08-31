@@ -1,27 +1,20 @@
-# はじめに
-以下で単に`DATA`と書いた時、それは実験内で取り回されるデータを示します。
-また、`STUDENT_DATA`は学生用テンプレートに渡されるデータ、
-`TEACHER_DATA`は教師用テンプレートに渡されるデータを示します。
-
-# スクリプトの呼び出し形式
-システムは実行時引数をつけてスクリプトを実行します
-例：`python main.py init`
-
 # API一覧
-実行時引数のつけ方は以下の３つがあります。
 
-| name | 実効時引数 | 説明 |
+| name | 引数 | 説明 |
 |---|---|---|
-| init | `init` | ゲーム作成時に呼ばれる |
-| join | `join DATA ID` | 学生が実験ページを開くたびに呼ばれる |
-| receive | `receive DATA RECEIVED_DATA [ID]` | ブラウザからデータが送られてきた時に呼ばれる 学生からの時はIDも渡される |
+| init/0 | - | 実験作成時に呼ばれる |
+| join/2 | `data, id` | 学生が実験ページを開くたびに呼ばれる |
+| receive/2 | `data, received_data` | ホストからデータが送られてきた時に呼ばれる |
+| receive/3 | `data, received_data, id` | 参加者からデータが送られてきた時に呼ばれる |
 
 # 出力形式
-以下のようなjsonデータを返してください。
-```javascript
-{
-    "data": DATA,
-    "participant": STUDENT_DATA,
-    "host": TEACHER_DATA
+以下のようなマップを返してください。
+```elixir
+%{
+    "data" => DATA,
+    "host" => HOST_MESSAGE,
+    "participant" => %{
+        PARTICIPANT_ID => PARTICIPANT_MESSAGE,
+    }
 }
 ```
